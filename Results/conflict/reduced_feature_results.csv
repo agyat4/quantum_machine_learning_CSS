@@ -1,0 +1,181 @@
+phase,seed,model,feat_sel,n_features,best_params,accuracy,f1,recall,precision,roc_auc,train_time
+Phase A,0,LogReg,PCA,4,"{'C': 100, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.88125,0.8805031446540881,0.875,0.8860759493670886,0.975,0.09329771995544434
+Phase A,0,SVM,PCA,4,"{'C': 1, 'gamma': 'auto', 'kernel': 'rbf', 'probability': True}",0.90625,0.9056603773584906,0.9,0.9113924050632911,0.9823437500000001,0.35997748374938965
+Phase A,0,MLP,PCA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.875,0.8701298701298701,0.8375,0.9054054054054054,0.9571875000000001,0.519350528717041
+Phase A,0,LogReg,PCA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.93125,0.9290322580645162,0.9,0.96,0.9853125,0.12216019630432129
+Phase A,0,SVM,PCA,6,"{'C': 1, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.93125,0.9299363057324841,0.9125,0.948051948051948,0.9853125,0.3004791736602783
+Phase A,0,MLP,PCA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.88125,0.8689655172413793,0.7875,0.9692307692307692,0.97515625,0.6109170913696289
+Phase A,0,LogReg,PCA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.9375,0.935064935064935,0.9,0.972972972972973,0.9809375,0.14428210258483887
+Phase A,0,SVM,PCA,8,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.93125,0.9281045751633987,0.8875,0.9726027397260274,0.98015625,0.3396923542022705
+Phase A,0,MLP,PCA,8,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.90625,0.8979591836734694,0.825,0.9850746268656716,0.96921875,0.6620693206787109
+Phase A,0,LogReg,ANOVA,4,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.96875,0.9685534591194969,0.9625,0.9746835443037974,0.99796875,0.10980868339538574
+Phase A,0,SVM,ANOVA,4,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.9625,0.9625,0.9625,0.9625,0.9965625,0.1796889305114746
+Phase A,0,MLP,ANOVA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (128,), 'max_iter': 500, 'random_state': 42}",0.96875,0.9685534591194969,0.9625,0.9746835443037974,0.99796875,0.39951181411743164
+Phase A,0,LogReg,ANOVA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.95625,0.9559748427672956,0.95,0.9620253164556962,0.9971875,0.13001465797424316
+Phase A,0,SVM,ANOVA,6,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.9625,0.9625,0.9625,0.9625,0.99625,0.20412397384643555
+Phase A,0,MLP,ANOVA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (64,), 'max_iter': 500, 'random_state': 42}",0.96875,0.9685534591194969,0.9625,0.9746835443037974,0.98,0.4617133140563965
+Phase A,0,LogReg,ANOVA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.95625,0.9554140127388535,0.9375,0.974025974025974,0.99484375,0.13319683074951172
+Phase A,0,SVM,ANOVA,8,"{'C': 1, 'gamma': 'auto', 'kernel': 'sigmoid', 'probability': True}",0.9625,0.9625,0.9625,0.9625,0.9964062499999999,0.22452330589294434
+Phase A,0,MLP,ANOVA,8,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.91875,0.912751677852349,0.85,0.9855072463768116,0.98546875,0.4519979953765869
+Phase B,1,LogReg,PCA,4,"{'C': 100, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.89375,0.8888888888888888,0.85,0.9315068493150684,0.97125,0.004583120346069336
+Phase B,1,SVM,PCA,4,"{'C': 1, 'gamma': 'auto', 'kernel': 'rbf', 'probability': True}",0.93125,0.9316770186335404,0.9375,0.9259259259259259,0.9823437500000001,0.04792284965515137
+Phase B,1,MLP,PCA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.90625,0.9044585987261147,0.8875,0.922077922077922,0.9690624999999999,0.08988237380981445
+Phase B,1,LogReg,PCA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.94375,0.9440993788819876,0.95,0.9382716049382716,0.98828125,0.005055665969848633
+Phase B,1,SVM,PCA,6,"{'C': 1, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.94375,0.9440993788819876,0.95,0.9382716049382716,0.9871875000000001,0.034742116928100586
+Phase B,1,MLP,PCA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.875,0.8823529411764706,0.9375,0.8333333333333334,0.97578125,0.13399791717529297
+Phase B,1,LogReg,PCA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.94375,0.9440993788819876,0.95,0.9382716049382716,0.98828125,0.0077550411224365234
+Phase B,1,SVM,PCA,8,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.94375,0.9440993788819876,0.95,0.9382716049382716,0.989375,0.0547032356262207
+Phase B,1,MLP,PCA,8,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.94375,0.9440993788819876,0.95,0.9382716049382716,0.9874999999999999,0.26029181480407715
+Phase B,1,LogReg,ANOVA,4,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.95,0.95,0.95,0.95,0.9918750000000001,0.004531383514404297
+Phase B,1,SVM,ANOVA,4,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.95,0.9518072289156626,0.9875,0.9186046511627907,0.99296875,0.027117013931274414
+Phase B,1,MLP,ANOVA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (128,), 'max_iter': 500, 'random_state': 42}",0.95,0.9493670886075949,0.9375,0.9615384615384616,0.9901562500000001,0.06288337707519531
+Phase B,1,LogReg,ANOVA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.9625,0.9625,0.9625,0.9625,0.993125,0.007998943328857422
+Phase B,1,SVM,ANOVA,6,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.95,0.9518072289156626,0.9875,0.9186046511627907,0.99421875,0.03778576850891113
+Phase B,1,MLP,ANOVA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (64,), 'max_iter': 500, 'random_state': 42}",0.89375,0.896969696969697,0.925,0.8705882352941177,0.9740625,0.07730841636657715
+Phase B,1,LogReg,ANOVA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.9625,0.9625,0.9625,0.9625,0.993125,0.01025247573852539
+Phase B,1,SVM,ANOVA,8,"{'C': 1, 'gamma': 'auto', 'kernel': 'sigmoid', 'probability': True}",0.9625,0.9634146341463414,0.9875,0.9404761904761905,0.993125,0.04469943046569824
+Phase B,1,MLP,ANOVA,8,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.95,0.9506172839506173,0.9625,0.9390243902439024,0.98921875,0.184065580368042
+Phase B,2,LogReg,PCA,4,"{'C': 100, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.85,0.8421052631578947,0.8,0.8888888888888888,0.935,0.003953695297241211
+Phase B,2,SVM,PCA,4,"{'C': 1, 'gamma': 'auto', 'kernel': 'rbf', 'probability': True}",0.8875,0.8875,0.8875,0.8875,0.9496875,0.04696011543273926
+Phase B,2,MLP,PCA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.83125,0.8211920529801324,0.775,0.8732394366197183,0.92140625,0.11866354942321777
+Phase B,2,LogReg,PCA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.88125,0.8758169934640523,0.8375,0.9178082191780822,0.968125,0.004534482955932617
+Phase B,2,SVM,PCA,6,"{'C': 1, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.8875,0.8846153846153846,0.8625,0.9078947368421053,0.9668749999999999,0.03472423553466797
+Phase B,2,MLP,PCA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.875,0.8666666666666667,0.8125,0.9285714285714286,0.9296875,0.12295794486999512
+Phase B,2,LogReg,PCA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.9125,0.9102564102564102,0.8875,0.9342105263157895,0.9668749999999999,0.007103919982910156
+Phase B,2,SVM,PCA,8,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.9125,0.9113924050632911,0.9,0.9230769230769231,0.96484375,0.06660342216491699
+Phase B,2,MLP,PCA,8,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.9,0.8918918918918919,0.825,0.9705882352941176,0.9578125000000001,0.19941282272338867
+Phase B,2,LogReg,ANOVA,4,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.9375,0.9375,0.9375,0.9375,0.9696875,0.005875349044799805
+Phase B,2,SVM,ANOVA,4,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.94375,0.9447852760736196,0.9625,0.927710843373494,0.9684375,0.02547931671142578
+Phase B,2,MLP,ANOVA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (128,), 'max_iter': 500, 'random_state': 42}",0.925,0.9230769230769231,0.9,0.9473684210526315,0.97015625,0.06992149353027344
+Phase B,2,LogReg,ANOVA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.94375,0.9433962264150944,0.9375,0.9493670886075949,0.97609375,0.011945724487304688
+Phase B,2,SVM,ANOVA,6,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.94375,0.9447852760736196,0.9625,0.927710843373494,0.9737499999999999,0.03219008445739746
+Phase B,2,MLP,ANOVA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (64,), 'max_iter': 500, 'random_state': 42}",0.90625,0.9090909090909091,0.9375,0.8823529411764706,0.9562499999999999,0.0851750373840332
+Phase B,2,LogReg,ANOVA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.94375,0.9433962264150944,0.9375,0.9493670886075949,0.98140625,0.01575469970703125
+Phase B,2,SVM,ANOVA,8,"{'C': 1, 'gamma': 'auto', 'kernel': 'sigmoid', 'probability': True}",0.9375,0.9382716049382716,0.95,0.926829268292683,0.98140625,0.03940391540527344
+Phase B,2,MLP,ANOVA,8,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.9,0.8947368421052632,0.85,0.9444444444444444,0.9684375000000001,0.16802167892456055
+Phase B,3,LogReg,PCA,4,"{'C': 100, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.9,0.8947368421052632,0.85,0.9444444444444444,0.97703125,0.004149198532104492
+Phase B,3,SVM,PCA,4,"{'C': 1, 'gamma': 'auto', 'kernel': 'rbf', 'probability': True}",0.91875,0.9171974522292994,0.9,0.935064935064935,0.9824999999999999,0.04629325866699219
+Phase B,3,MLP,PCA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.90625,0.9006622516556292,0.85,0.9577464788732394,0.954375,0.08618640899658203
+Phase B,3,LogReg,PCA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.925,0.922077922077922,0.8875,0.9594594594594594,0.98578125,0.005650520324707031
+Phase B,3,SVM,PCA,6,"{'C': 1, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.91875,0.9161290322580645,0.8875,0.9466666666666667,0.9856250000000001,0.03329133987426758
+Phase B,3,MLP,PCA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.925,0.922077922077922,0.8875,0.9594594594594594,0.9865625,0.2342207431793213
+Phase B,3,LogReg,PCA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.9125,0.9078947368421053,0.8625,0.9583333333333334,0.9809375,0.008026838302612305
+Phase B,3,SVM,PCA,8,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.90625,0.9032258064516129,0.875,0.9333333333333333,0.9767187500000001,0.06123948097229004
+Phase B,3,MLP,PCA,8,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.875,0.863013698630137,0.7875,0.9545454545454546,0.97359375,0.1878831386566162
+Phase B,3,LogReg,ANOVA,4,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.93125,0.9299363057324841,0.9125,0.948051948051948,0.98140625,0.005285024642944336
+Phase B,3,SVM,ANOVA,4,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.93125,0.9308176100628931,0.925,0.9367088607594937,0.9725000000000001,0.0248565673828125
+Phase B,3,MLP,ANOVA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (128,), 'max_iter': 500, 'random_state': 42}",0.89375,0.8859060402684564,0.825,0.9565217391304348,0.9818749999999999,0.06423068046569824
+Phase B,3,LogReg,ANOVA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.94375,0.9426751592356688,0.925,0.961038961038961,0.98359375,0.009482860565185547
+Phase B,3,SVM,ANOVA,6,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.93125,0.9308176100628931,0.925,0.9367088607594937,0.9654687500000001,0.039748191833496094
+Phase B,3,MLP,ANOVA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (64,), 'max_iter': 500, 'random_state': 42}",0.925,0.9240506329113924,0.9125,0.9358974358974359,0.9746874999999999,0.08986306190490723
+Phase B,3,LogReg,ANOVA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.94375,0.9426751592356688,0.925,0.961038961038961,0.98390625,0.011223316192626953
+Phase B,3,SVM,ANOVA,8,"{'C': 1, 'gamma': 'auto', 'kernel': 'sigmoid', 'probability': True}",0.93125,0.9308176100628931,0.925,0.9367088607594937,0.979375,0.043097496032714844
+Phase B,3,MLP,ANOVA,8,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.89375,0.8859060402684564,0.825,0.9565217391304348,0.97859375,0.10727715492248535
+Phase B,4,LogReg,PCA,4,"{'C': 100, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.86875,0.864516129032258,0.8375,0.8933333333333333,0.949375,0.004090785980224609
+Phase B,4,SVM,PCA,4,"{'C': 1, 'gamma': 'auto', 'kernel': 'rbf', 'probability': True}",0.9125,0.9146341463414634,0.9375,0.8928571428571429,0.96421875,0.046710968017578125
+Phase B,4,MLP,PCA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.89375,0.89171974522293,0.875,0.9090909090909091,0.95,0.17399287223815918
+Phase B,4,LogReg,PCA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.90625,0.9056603773584906,0.9,0.9113924050632911,0.969375,0.004956483840942383
+Phase B,4,SVM,PCA,6,"{'C': 1, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.9,0.8987341772151899,0.8875,0.9102564102564102,0.96859375,0.038967132568359375
+Phase B,4,MLP,PCA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.9,0.8987341772151899,0.8875,0.9102564102564102,0.9706250000000001,0.3073151111602783
+Phase B,4,LogReg,PCA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.9125,0.9113924050632911,0.9,0.9230769230769231,0.9700000000000001,0.005629062652587891
+Phase B,4,SVM,PCA,8,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.9125,0.9113924050632911,0.9,0.9230769230769231,0.9709375,0.05922818183898926
+Phase B,4,MLP,PCA,8,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.9125,0.9113924050632911,0.9,0.9230769230769231,0.97375,0.418184757232666
+Phase B,4,LogReg,ANOVA,4,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.91875,0.9192546583850931,0.925,0.9135802469135802,0.98578125,0.004297018051147461
+Phase B,4,SVM,ANOVA,4,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.93125,0.9333333333333333,0.9625,0.9058823529411765,0.9821875,0.030124664306640625
+Phase B,4,MLP,ANOVA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (128,), 'max_iter': 500, 'random_state': 42}",0.825,0.8,0.7,0.9333333333333333,0.9776562500000001,0.057504892349243164
+Phase B,4,LogReg,ANOVA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.93125,0.9325153374233128,0.95,0.9156626506024096,0.984375,0.008296012878417969
+Phase B,4,SVM,ANOVA,6,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.93125,0.9333333333333333,0.9625,0.9058823529411765,0.9818749999999999,0.03894972801208496
+Phase B,4,MLP,ANOVA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (64,), 'max_iter': 500, 'random_state': 42}",0.91875,0.9212121212121213,0.95,0.8941176470588236,0.9751562500000001,0.08598804473876953
+Phase B,4,LogReg,ANOVA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.93125,0.9325153374233128,0.95,0.9156626506024096,0.9837499999999999,0.007859945297241211
+Phase B,4,SVM,ANOVA,8,"{'C': 1, 'gamma': 'auto', 'kernel': 'sigmoid', 'probability': True}",0.93125,0.9333333333333333,0.9625,0.9058823529411765,0.9846875,0.04429292678833008
+Phase B,4,MLP,ANOVA,8,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.91875,0.9192546583850931,0.925,0.9135802469135802,0.9684375000000001,0.1148827075958252
+Phase B,5,LogReg,PCA,4,"{'C': 100, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.8875,0.8846153846153846,0.8625,0.9078947368421053,0.96484375,0.0044803619384765625
+Phase B,5,SVM,PCA,4,"{'C': 1, 'gamma': 'auto', 'kernel': 'rbf', 'probability': True}",0.93125,0.9316770186335404,0.9375,0.9259259259259259,0.9653125,0.04994940757751465
+Phase B,5,MLP,PCA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.83125,0.8163265306122449,0.75,0.8955223880597015,0.938125,0.0673682689666748
+Phase B,5,LogReg,PCA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.93125,0.9316770186335404,0.9375,0.9259259259259259,0.97921875,0.004574775695800781
+Phase B,5,SVM,PCA,6,"{'C': 1, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.91875,0.9192546583850931,0.925,0.9135802469135802,0.9809375,0.03901052474975586
+Phase B,5,MLP,PCA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.88125,0.8805031446540881,0.875,0.8860759493670886,0.96703125,0.15464162826538086
+Phase B,5,LogReg,PCA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.925,0.925,0.925,0.925,0.97859375,0.0061304569244384766
+Phase B,5,SVM,PCA,8,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.93125,0.9316770186335404,0.9375,0.9259259259259259,0.9778125,0.059911251068115234
+Phase B,5,MLP,PCA,8,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.93125,0.9308176100628931,0.925,0.9367088607594937,0.9784375,0.3664877414703369
+Phase B,5,LogReg,ANOVA,4,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.94375,0.9440993788819876,0.95,0.9382716049382716,0.9901562500000001,0.003832578659057617
+Phase B,5,SVM,ANOVA,4,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.95,0.9512195121951219,0.975,0.9285714285714286,0.9734375,0.03604292869567871
+Phase B,5,MLP,ANOVA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (128,), 'max_iter': 500, 'random_state': 42}",0.9625,0.9620253164556962,0.95,0.9743589743589743,0.9901562500000001,0.0640113353729248
+Phase B,5,LogReg,ANOVA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.95625,0.9565217391304348,0.9625,0.9506172839506173,0.9915625,0.005280494689941406
+Phase B,5,SVM,ANOVA,6,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.95,0.9512195121951219,0.975,0.9285714285714286,0.9690624999999999,0.05729246139526367
+Phase B,5,MLP,ANOVA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (64,), 'max_iter': 500, 'random_state': 42}",0.93125,0.9316770186335404,0.9375,0.9259259259259259,0.99265625,0.050846099853515625
+Phase B,5,LogReg,ANOVA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.95625,0.9565217391304348,0.9625,0.9506172839506173,0.9918750000000001,0.006688833236694336
+Phase B,5,SVM,ANOVA,8,"{'C': 1, 'gamma': 'auto', 'kernel': 'sigmoid', 'probability': True}",0.95,0.9506172839506173,0.9625,0.9390243902439024,0.98828125,0.05315732955932617
+Phase B,5,MLP,ANOVA,8,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.91875,0.9192546583850931,0.925,0.9135802469135802,0.9810937499999999,0.12706303596496582
+Phase B,6,LogReg,PCA,4,"{'C': 100, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.85,0.8481012658227848,0.8375,0.8589743589743589,0.95,0.004486083984375
+Phase B,6,SVM,PCA,4,"{'C': 1, 'gamma': 'auto', 'kernel': 'rbf', 'probability': True}",0.8875,0.8875,0.8875,0.8875,0.96125,0.046034812927246094
+Phase B,6,MLP,PCA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.85625,0.8535031847133758,0.8375,0.8701298701298701,0.95453125,0.1831521987915039
+Phase B,6,LogReg,PCA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.91875,0.9161290322580645,0.8875,0.9466666666666667,0.97859375,0.004554271697998047
+Phase B,6,SVM,PCA,6,"{'C': 1, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.9375,0.9375,0.9375,0.9375,0.97859375,0.034101009368896484
+Phase B,6,MLP,PCA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.93125,0.9299363057324841,0.9125,0.948051948051948,0.9790625,0.3388035297393799
+Phase B,6,LogReg,PCA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.9125,0.9090909090909091,0.875,0.9459459459459459,0.98203125,0.007323741912841797
+Phase B,6,SVM,PCA,8,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.9125,0.9113924050632911,0.9,0.9230769230769231,0.9784375000000001,0.049576520919799805
+Phase B,6,MLP,PCA,8,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.90625,0.9019607843137255,0.8625,0.9452054794520548,0.9785937499999999,0.23100948333740234
+Phase B,6,LogReg,ANOVA,4,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.94375,0.9433962264150944,0.9375,0.9493670886075949,0.986875,0.003831148147583008
+Phase B,6,SVM,ANOVA,4,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.9375,0.9382716049382716,0.95,0.926829268292683,0.98609375,0.02712845802307129
+Phase B,6,MLP,ANOVA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (128,), 'max_iter': 500, 'random_state': 42}",0.95625,0.9554140127388535,0.9375,0.974025974025974,0.9865625,0.06933283805847168
+Phase B,6,LogReg,ANOVA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.94375,0.9433962264150944,0.9375,0.9493670886075949,0.98734375,0.007613658905029297
+Phase B,6,SVM,ANOVA,6,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.93125,0.9325153374233128,0.95,0.9156626506024096,0.9862500000000001,0.03615379333496094
+Phase B,6,MLP,ANOVA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (64,), 'max_iter': 500, 'random_state': 42}",0.9375,0.9382716049382716,0.95,0.926829268292683,0.98046875,0.10057902336120605
+Phase B,6,LogReg,ANOVA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.94375,0.9433962264150944,0.9375,0.9493670886075949,0.9871875000000001,0.008536815643310547
+Phase B,6,SVM,ANOVA,8,"{'C': 1, 'gamma': 'auto', 'kernel': 'sigmoid', 'probability': True}",0.93125,0.9325153374233128,0.95,0.9156626506024096,0.98609375,0.04238128662109375
+Phase B,6,MLP,ANOVA,8,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.9,0.8961038961038961,0.8625,0.9324324324324325,0.9754687500000001,0.1137855052947998
+Phase B,7,LogReg,PCA,4,"{'C': 100, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.8375,0.8289473684210527,0.7875,0.875,0.9460937500000001,0.004239082336425781
+Phase B,7,SVM,PCA,4,"{'C': 1, 'gamma': 'auto', 'kernel': 'rbf', 'probability': True}",0.89375,0.8930817610062893,0.8875,0.8987341772151899,0.9653125,0.049266815185546875
+Phase B,7,MLP,PCA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.93125,0.9325153374233128,0.95,0.9156626506024096,0.96921875,0.28612303733825684
+Phase B,7,LogReg,PCA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.925,0.925,0.925,0.925,0.97625,0.0050258636474609375
+Phase B,7,SVM,PCA,6,"{'C': 1, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.93125,0.9325153374233128,0.95,0.9156626506024096,0.97578125,0.034349679946899414
+Phase B,7,MLP,PCA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.90625,0.9006622516556292,0.85,0.9577464788732394,0.9706249999999998,0.42313075065612793
+Phase B,7,LogReg,PCA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.9375,0.9382716049382716,0.95,0.926829268292683,0.9746875,0.006931304931640625
+Phase B,7,SVM,PCA,8,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.93125,0.9325153374233128,0.95,0.9156626506024096,0.97421875,0.053247928619384766
+Phase B,7,MLP,PCA,8,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.9125,0.9078947368421053,0.8625,0.9583333333333334,0.9698437499999999,0.22900676727294922
+Phase B,7,LogReg,ANOVA,4,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.9375,0.9375,0.9375,0.9375,0.9853124999999999,0.005017757415771484
+Phase B,7,SVM,ANOVA,4,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.9375,0.9390243902439024,0.9625,0.9166666666666666,0.9762500000000001,0.026639938354492188
+Phase B,7,MLP,ANOVA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (128,), 'max_iter': 500, 'random_state': 42}",0.91875,0.9150326797385621,0.875,0.958904109589041,0.9851562500000001,0.07622075080871582
+Phase B,7,LogReg,ANOVA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.9375,0.9382716049382716,0.95,0.926829268292683,0.9853125,0.008249521255493164
+Phase B,7,SVM,ANOVA,6,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.9375,0.9390243902439024,0.9625,0.9166666666666666,0.9760937500000002,0.03934979438781738
+Phase B,7,MLP,ANOVA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (64,), 'max_iter': 500, 'random_state': 42}",0.9375,0.9382716049382716,0.95,0.926829268292683,0.9745312500000001,0.12060260772705078
+Phase B,7,LogReg,ANOVA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.9375,0.9375,0.9375,0.9375,0.985,0.010102033615112305
+Phase B,7,SVM,ANOVA,8,"{'C': 1, 'gamma': 'auto', 'kernel': 'sigmoid', 'probability': True}",0.9375,0.9390243902439024,0.9625,0.9166666666666666,0.9842187499999999,0.04641461372375488
+Phase B,7,MLP,ANOVA,8,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.925,0.9259259259259259,0.9375,0.9146341463414634,0.9821875,0.37488245964050293
+Phase B,8,LogReg,PCA,4,"{'C': 100, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.8875,0.8860759493670886,0.875,0.8974358974358975,0.9673437500000001,0.004275798797607422
+Phase B,8,SVM,PCA,4,"{'C': 1, 'gamma': 'auto', 'kernel': 'rbf', 'probability': True}",0.88125,0.8819875776397516,0.8875,0.8765432098765432,0.96734375,0.049016475677490234
+Phase B,8,MLP,PCA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.825,0.8426966292134831,0.9375,0.7653061224489796,0.910625,0.19185733795166016
+Phase B,8,LogReg,PCA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.94375,0.9426751592356688,0.925,0.961038961038961,0.98578125,0.00529789924621582
+Phase B,8,SVM,PCA,6,"{'C': 1, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.9375,0.9358974358974359,0.9125,0.9605263157894737,0.98609375,0.036777496337890625
+Phase B,8,MLP,PCA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.94375,0.9419354838709677,0.9125,0.9733333333333334,0.984375,0.2430248260498047
+Phase B,8,LogReg,PCA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.9375,0.9358974358974359,0.9125,0.9605263157894737,0.98703125,0.010817527770996094
+Phase B,8,SVM,PCA,8,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.93125,0.9290322580645162,0.9,0.96,0.98703125,0.06431245803833008
+Phase B,8,MLP,PCA,8,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.8625,0.8428571428571429,0.7375,0.9833333333333333,0.98046875,0.29215383529663086
+Phase B,8,LogReg,ANOVA,4,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.9625,0.9625,0.9625,0.9625,0.9825,0.0041484832763671875
+Phase B,8,SVM,ANOVA,4,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.9625,0.9625,0.9625,0.9625,0.98265625,0.026691913604736328
+Phase B,8,MLP,ANOVA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (128,), 'max_iter': 500, 'random_state': 42}",0.9375,0.935064935064935,0.9,0.972972972972973,0.98703125,0.07243609428405762
+Phase B,8,LogReg,ANOVA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.9625,0.9625,0.9625,0.9625,0.9829687500000001,0.006966114044189453
+Phase B,8,SVM,ANOVA,6,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.9625,0.9625,0.9625,0.9625,0.9825,0.0374753475189209
+Phase B,8,MLP,ANOVA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (64,), 'max_iter': 500, 'random_state': 42}",0.90625,0.9090909090909091,0.9375,0.8823529411764706,0.9753124999999999,0.1559906005859375
+Phase B,8,LogReg,ANOVA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.9625,0.9625,0.9625,0.9625,0.9828125,0.0066182613372802734
+Phase B,8,SVM,ANOVA,8,"{'C': 1, 'gamma': 'auto', 'kernel': 'sigmoid', 'probability': True}",0.9625,0.9625,0.9625,0.9625,0.98390625,0.04799365997314453
+Phase B,8,MLP,ANOVA,8,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.9125,0.9135802469135802,0.925,0.9024390243902439,0.97828125,0.2366654872894287
+Phase B,9,LogReg,PCA,4,"{'C': 100, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.9,0.8974358974358975,0.875,0.9210526315789473,0.9537500000000001,0.004153251647949219
+Phase B,9,SVM,PCA,4,"{'C': 1, 'gamma': 'auto', 'kernel': 'rbf', 'probability': True}",0.89375,0.89171974522293,0.875,0.9090909090909091,0.96703125,0.049410104751586914
+Phase B,9,MLP,PCA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.875,0.8666666666666667,0.8125,0.9285714285714286,0.9471875000000001,0.10794782638549805
+Phase B,9,LogReg,PCA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.925,0.9259259259259259,0.9375,0.9146341463414634,0.97703125,0.0052032470703125
+Phase B,9,SVM,PCA,6,"{'C': 1, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.91875,0.9192546583850931,0.925,0.9135802469135802,0.9767187499999999,0.03945350646972656
+Phase B,9,MLP,PCA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.9125,0.9125,0.9125,0.9125,0.975,0.27749204635620117
+Phase B,9,LogReg,PCA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.9375,0.9390243902439024,0.9625,0.9166666666666666,0.983125,0.0070037841796875
+Phase B,9,SVM,PCA,8,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.95,0.9506172839506173,0.9625,0.9390243902439024,0.9834375000000001,0.059664249420166016
+Phase B,9,MLP,PCA,8,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (128, 64), 'max_iter': 500, 'random_state': 42}",0.81875,0.8397790055248618,0.95,0.7524752475247525,0.93921875,0.1484212875366211
+Phase B,9,LogReg,ANOVA,4,"{'C': 1, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}",0.95,0.9512195121951219,0.975,0.9285714285714286,0.99125,0.005788087844848633
+Phase B,9,SVM,ANOVA,4,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.94375,0.9454545454545454,0.975,0.9176470588235294,0.9839062500000001,0.030837297439575195
+Phase B,9,MLP,ANOVA,4,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (128,), 'max_iter': 500, 'random_state': 42}",0.95,0.95,0.95,0.95,0.98953125,0.0778963565826416
+Phase B,9,LogReg,ANOVA,6,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.95,0.9512195121951219,0.975,0.9285714285714286,0.9915624999999999,0.011700153350830078
+Phase B,9,SVM,ANOVA,6,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear', 'probability': True}",0.94375,0.9454545454545454,0.975,0.9176470588235294,0.9810937500000001,0.047719717025756836
+Phase B,9,MLP,ANOVA,6,"{'activation': 'tanh', 'early_stopping': True, 'hidden_layer_sizes': (64,), 'max_iter': 500, 'random_state': 42}",0.9375,0.9397590361445783,0.975,0.9069767441860465,0.98703125,0.14249587059020996
+Phase B,9,LogReg,ANOVA,8,"{'C': 1, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}",0.95,0.9512195121951219,0.975,0.9285714285714286,0.99171875,0.014681577682495117
+Phase B,9,SVM,ANOVA,8,"{'C': 1, 'gamma': 'auto', 'kernel': 'sigmoid', 'probability': True}",0.94375,0.9454545454545454,0.975,0.9176470588235294,0.990625,0.04077577590942383
+Phase B,9,MLP,ANOVA,8,"{'activation': 'relu', 'early_stopping': True, 'hidden_layer_sizes': (64, 64), 'max_iter': 500, 'random_state': 42}",0.94375,0.9447852760736196,0.9625,0.927710843373494,0.985625,0.10239839553833008
